@@ -164,3 +164,47 @@ header p{
   }
   .widget{ min-height:140px; }
 }
+
+
+.pomodoro{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  flex:1;
+}
+
+.pomodoro-time{
+  font-family:'Outfit', sans-serif;
+  font-size:2.4rem;
+  font-weight:500;
+  color:var(--ink);
+}
+
+.pomodoro-actions{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.pomodoro-btn{
+  border:1px solid var(--card-border);
+  border-radius:12px;
+  background:rgba(255,255,255,0.6);
+  color:var(--accent);
+  font-family:'Inter', sans-serif;
+  font-size:0.85rem;
+  padding:9px 18px;
+  cursor:pointer;
+  transition:background .2s ease, transform .15s ease;
+}
+
+.pomodoro-btn:hover{
+  background:rgba(255,255,255,0.9);
+  transform:translateY(-1px);
+}
+
+.pomodoro-btn:active{
+  transform:translateY(0);
+}
